@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sou Cristão e Conheço a Bíblia</title>
+    <!-- Importando uma fonte mais elegante -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <!-- TELA 1: LOGIN -->
+    <div id="screen-start" class="card">
+        <div style="font-size: 4rem; margin-bottom: 10px;">📖</div>
+        <h1>Sou Cristão e <br><span style="color: var(--secondary)">Conheço a Bíblia</span></h1>
+        <p>Prepare o seu coração e teste os seus conhecimentos na Palavra.</p>
+        <input type="text" id="user-name" placeholder="Como se chama, irmão(ã)?">
+        <button class="btn-main" onclick="startGame()">Começar Jornada</button>
+        <p>Projecto Criado Por Teodoro Cucubica Web</p>
+    </div>
+
+    <!-- TELA 2: JOGO -->
+    <div id="screen-game" class="card hidden">
+        <div class="header-game">
+            <span id="player-tag" style="font-weight: 600; color: var(--primary);"></span>
+            <span id="level-badge" class="badge"></span>
+        </div>
+        
+        <div class="progress-container">
+            <div id="progress-bar" class="progress-bar"></div>
+        </div>
+
+        <div id="timer-display"></div>
+
+        <div style="text-align: right; font-size: 0.8rem; color: #888; margin-bottom: 10px;">
+            Pergunta <span id="current-num">1</span> de 20
+        </div>
+
+        <!-- Barra de Tempo e Contador -->
+    <div style="margin-bottom: 15px;">
+    <div style="display: flex; justify-content: space-between; font-size: 0.8rem; font-weight: bold; color: var(--danger); margin-bottom: 5px;">
+        <span>TEMPO RESTANTE</span>
+        <span id="timer-number">30s</span>
+    </div>
+    <div style="width: 100%; height: 6px; background: #eee; border-radius: 10px; overflow: hidden;">
+        <div id="timer-bar" style="width: 100%; height: 100%; background: var(--danger); transition: width 1s linear;"></div>
+    </div>
+</div>
+
+
+        <h2 id="question-text" style="font-size: 1.3rem; min-height: 80px;"></h2>
+
+        <div class="options-list" id="options-container"></div>
+
+        <div id="feedback-area" class="hidden"></div>
+
+        <button id="next-btn" class="btn-main hidden" style="margin-top: 20px;" onclick="handleNext()">
+            Próxima Pergunta →
+        </button>
+    </div>
+
+    <!-- TELA 3: RESULTADO -->
+    <div id="screen-result" class="card hidden">
+        <div id="result-icon" style="font-size: 4rem;">🏆</div>
+        <h2 id="result-title"></h2>
+        <p id="result-msg"></p>
+        <div id="score-final" style="font-size: 2rem; font-weight: 800; color: var(--primary); margin: 20px 0;"></div>
+        <button id="result-action" class="btn-main" onclick="location.reload()">Recomeçar do Zero</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
