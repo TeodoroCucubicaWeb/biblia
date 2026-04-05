@@ -45,6 +45,29 @@
     // --- NÍVEL 2: DISCÍPULO (Médio) ---
     { q: "Qual o livro mais longo da Bíblia?", options: ["Gênesis", "Isaías", "Salmos", "Jeremias"], correct: 2, ref: "Livro de Salmos", level: 2 },
 
+    { q: "Quem liderou a conquista de Jericó e as muralhas caíram?", options: ["Calebe", "Josué", "Gideão", "Samuel"], correct: 1, ref: "Josué 6", level: 2 },
+
+    { q: "Qual o nome do monte onde Elias desafiou os profetas de Baal?", options: ["Sinai", "Nebo", "Tabor", "Carmelo"], correct: 3, ref: "1 Reis 18", level: 2 },
+
+    { q: "Qual rei babilônico viu a escrita na parede durante um banquete?", options: ["Belsazar", "Dario", "Ciro", "Nabucodonosor"], correct: 0, ref: "Daniel 5", level: 2 },
+
+    { q: "Zaqueu, o cobrador de impostos, subiu em qual árvore para ver Jesus?", options: ["Oliveira", "Figueira Brava", "Cedro", "Palmeira"], correct: 1, ref: "Lucas 19:4", level: 2 },
+
+     { q: "Quem foi a rainha que salvou o povo judeu da destruição na Pérsia?", options: ["Rute", "Ester", "Vasti", "Jezabel"], correct: 1, ref: "Livro de Ester", level: 2 },
+
+    { q: "Qual discípulo é conhecido por ter duvidado da ressurreição?", options: ["Filipe", "Tomé", "Bartolomeu", "Judas Tadeu"], correct: 1, ref: "João 20:24", level: 2 },
+
+     { q: "Qual era o nome de batismo do apóstolo Paulo?", options: ["Barnabé", "Saulo", "Cefas", "Marcos"], correct: 1, ref: "Atos 9:11", level: 3 },
+
+    { q: "Qual rei de Judá viu o sol retroceder dez graus como sinal?", options: ["Josias", "Ezequias", "Manassés", "Uzias"], correct: 1, ref: "2 Reis 20:11", level: 3 },
+
+    { q: "Quantos anos durou a construção do Templo de Salomão?", options: ["3 anos", "7 anos", "12 anos", "40 anos"], correct: 1, ref: "1 Reis 6:38", level: 3 },
+
+    { q: "Qual o nome do lugar onde Jesus suou gotas de sangue antes de ser preso?", options: ["Gólgota", "Sinai", "Getsêmani", "Sion"], correct: 2, ref: "Lucas 22:44", level: 3 },
+
+    { q: "Quem escreveu o livro de Hebreus (segundo a tradição mais debatida)?", options: ["Paulo", "Apolo", "Barnabé", "Autor Desconhecido"], correct: 3, ref: "Cânon NT", level: 3 },
+
+
     { q: "Quem escreveu a maioria das epístolas?", options: ["Pedro", "João", "Tiago", "Paulo"], correct: 3, ref: "Novo Testamento", level: 2 },
 
     { q: "Qual discípulo andou sobre as águas com Jesus?", options: ["João", "André", "Pedro", "Tiago"], correct: 2, ref: "Mateus 14:29", level: 2 },
